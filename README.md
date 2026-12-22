@@ -45,14 +45,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-
-## 📊 Most Used Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayalighogale&layout=compact&theme=tokyonight&langs_count=8" alt="Most Used Languages" />
-</p>
-
-
 ## 📈 GitHub Statistics
 
 <p align="center">
