@@ -10,8 +10,8 @@
 ---
 
 ## 👩‍💻 About Me
--🎓 BCA graduate from SNDT Women's University, Mumbai (2026) with a CGPA of 9.28.
--💻 Completed an internship as an IT Support Intern at Nathani Group (Dec 2025 – Jan 2026), working with Windows OS, SQL Server, networking, server configuration and technical troubleshooting.
+- 🎓 BCA graduate from SNDT Women's University, Mumbai (2026) with a CGPA of 9.28.
+- 💻 Completed an internship as an IT Support Intern at Nathani Group (Dec 2025 – Jan 2026), working with Windows OS, SQL Server, networking, server configuration and technical troubleshooting.
 - 📊 Passionate about Data Analytics and Business Intelligence.
 - 💻 Skilled in Python, SQL, Power BI and Advanced Excel.
 - 🤖 Learning Machine Learning and AI.
